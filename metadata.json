@@ -1,0 +1,6 @@
+{
+  "name": "Chat Atendimento - Reconstrução Typebot",
+  "description": "Aplicação web conversacional independente e responsiva reconstruída a partir de fluxo Typebot com execução em tempo real, variáveis e suporte a validação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
